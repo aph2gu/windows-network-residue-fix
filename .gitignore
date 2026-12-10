@@ -1,0 +1,22 @@
+# logs / backups produced by the tool
+*.log
+cleanup-network-residue.log
+backup/
+*.reg
+
+# PowerShell
+*.tmp
+.tmp-*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# local report exports
+diag*.txt
+!docs/example-diagnostic-output.txt
+
+# local scratch / old debug artifacts (not published)
+_dev-archive/

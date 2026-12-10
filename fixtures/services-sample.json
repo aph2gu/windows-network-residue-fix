@@ -1,0 +1,42 @@
+[
+  {
+    "Name": "nfwfp",
+    "Type": 1,
+    "Start": 1,
+    "ImagePath": "C:\\Program Files\\Leigod\\nfwfp.sys",
+    "ExpectedClass": "NameHeuristic",
+    "Note": "Leigod accelerator WFP driver (non-system path)."
+  },
+  {
+    "Name": "netfilter2",
+    "Type": 1,
+    "Start": 2,
+    "ImagePath": "C:\\Program Files\\Common Files\\Netfilter\\netfilter2.sys",
+    "ExpectedClass": "NetBinding",
+    "Note": "Generic Netfilter SDK; classified via NDIS adapter binding when bound."
+  },
+  {
+    "Name": "xlaccwfp",
+    "Type": 1,
+    "Start": 2,
+    "ImagePath": "C:\\Program Files\\Thunder\\xlaccwfp.sys",
+    "ExpectedClass": "NameHeuristic",
+    "Note": "Thunder accelerator WFP driver."
+  },
+  {
+    "Name": "hrwfpdrv",
+    "Type": 1,
+    "Start": 1,
+    "ImagePath": "C:\\Program Files\\Huorong\\hrwfpdrv.sys",
+    "ExpectedClass": "NameHeuristic",
+    "Note": "Huorong security; on the built-in whitelist, never modified."
+  },
+  {
+    "Name": "zzzstorage",
+    "Type": 1,
+    "Start": 2,
+    "ImagePath": "C:\\Program Files\\Vendor\\zzzstorage.sys",
+    "ExpectedClass": "Unknown",
+    "Note": "Storage-class driver; not network -> listed only, never touched."
+  }
+]

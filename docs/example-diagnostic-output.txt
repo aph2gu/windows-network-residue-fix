@@ -1,0 +1,45 @@
+# Example output (redacted, illustrative only)
+
+The snippets below show the shape of the output, not a real machine dump.
+
+## cleanup-network-residue.ps1 -Diagnose
+
+==============================================================
+cleanup-network-residue  2026-12-10 15:01:09
+log : C:\Users\<you>\AppData\Local\Temp\cleanup-network-residue.log
+
+##### ADAPTERS
+20   WLAN                       MediaTek Wi-Fi 6 MT7921 Wireless LAN Card   Up          2C-98-11-02-0F-E3
+49   vEthernet (FSE HostVnic)   Hyper-V Virtual Ethernet Container Adapter  Up          00-15-5D-73-48-3F
+
+##### DEFAULT ROUTES
+if20   WLAN                     nexthop=192.168.0.1      metric=0      NetMgmt
+
+##### THIRD-PARTY KERNEL DRIVERS (ImagePath outside system dirs)
+  SangforDnsDrv_7,5,0,1          Start=Demand   now=Stopped   [network]  class=NameHeuristic
+      path=\??\C:\Program Files (x86)\Sangfor\SSL\DnsDriver2\SangforDnsDrv.sys
+      evid=service name matches a network pattern
+  SangforTcpDrv_7,5,0,1          Start=Demand   now=Stopped   [network]  class=NameHeuristic
+      path=\??\C:\Program Files (x86)\Sangfor\SSL\TcpDriver2\SangforTcpDrv.sys
+      evid=service name matches a network pattern
+
+##### WINSOCK LSP (non-Microsoft provider paths)
+
+##### HOSTS (blocked 127.0.0.1 entries)
+  file: C:\WINDOWS\System32\drivers\etc\hosts
+  blocked-to-127.0.0.1 entries: 0
+
+##### RUNNING VPN / ACCELERATOR PROCESSES
+  none
+
+Done. log: C:\Users\<you>\AppData\Local\Temp\cleanup-network-residue.log
+
+## cleanup-network-residue.ps1 -RemediationPlan
+
+##### REMEDIATION PLAN (no changes made)
+Network driver candidates: 2
+  - SangforDnsDrv_7,5,0,1          class=NameHeuristic  Start=Demand   -> ask K(keep-demand)/D(disable)/R(delete)/S(skip)
+  - SangforTcpDrv_7,5,0,1          class=NameHeuristic  Start=Demand   -> ask K(keep-demand)/D(disable)/R(delete)/S(skip)
+Unknown-class drivers (listed, will NOT be touched automatically): 1
+  - zzzstorage                     no network signal
+hosts 127.0.0.1 blocks to remove: 0
