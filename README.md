@@ -1,5 +1,9 @@
 # Windows Network Residue Fix
 
+<p align="center">
+  <a href="README.md">English</a> &bull; <a href="README_zh.md">简体中文</a>
+</p>
+
 [![CI](https://github.com/aph2gu/windows-network-residue-fix/actions/workflows/ci.yml/badge.svg)](https://github.com/aph2gu/windows-network-residue-fix/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-blue.svg)]()
